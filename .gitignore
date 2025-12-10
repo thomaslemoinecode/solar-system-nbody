@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environnements Virtuels ---
+venv/
+env/
+.env
+
+# --- IDE & Éditeurs ---
+.vscode/
+.idea/
+*.swp
+
+# --- Données Volumineuses (Skyfield/NASA) ---
+# On ne veut pas envoyer le fichier d'éphémérides de 15Mo+ sur GitHub
+# Le script le téléchargera automatiquement si besoin.
+*.bsp
+
+# --- Système ---
+.DS_Store
+Thumbs.db

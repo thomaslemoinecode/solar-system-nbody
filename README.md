@@ -35,16 +35,16 @@ Ce projet sert de **Preuve de Concept (PoC)** démontrant une double compétence
 
 1.  **Cloner le dépôt :**
     ```bash
-    git clone [https://github.com/votre-username/nbody-simulation.git](https://github.com/votre-username/nbody-simulation.git)
-    cd nbody-simulation
+    git clone [https://github.com/thomaslemoinecode/solar-system-nbody.git](https://github.com/thomaslemoinecode/solar-system-nbody.git)
+    cd solar-system-nbody
     ```
 
 2.  **Créer un environnement virtuel :**
     ```bash
     python -m venv venv
-    # Windows
+    # Activation (Windows) :
     .\venv\Scripts\activate
-    # Linux/Mac
+    # Activation (Mac/Linux) :
     source venv/bin/activate
     ```
 
